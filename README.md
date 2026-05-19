@@ -1,16 +1,28 @@
-## Hi there 👋
+**Chemical Engineer** (MSc, Aristotle University of Thessaloniki) working at the intersection of **process engineering** and **industrial data**.
 
-<!--
-**AlexKaravasa/AlexKaravasa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I focus on turning operational data into decisions — production scheduling, process optimization, and digitalization of legacy industrial workflows.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+####  What I work with
+
+**Process & Optimization**
+`GAMS` · `Aspen Plus` · `MATLAB` · process simulation · linear & mixed-integer programming
+
+**Data & Scripting**
+`Python` (pandas, numpy) · `SQL` · `Excel`  · data analysis
+
+**AI-assisted engineering**
+I build tools and prototypes using `Claude Code` and modern LLM workflows for rapid iteration on engineering problems.
+
+---
+
+####  Experience
+
+- **Isomat S.A.** — Production data digitalization & scheduling optimization
+- **Anakem** — Technical office, engineering studies
+
+---
+
+####  Get in touch
+AlexandrosKaravasa@gmail.com
